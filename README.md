@@ -8,6 +8,6 @@ Esse .editorconfig define um padrão bem rígido e consistente para código C#. 
 - Corpo de membros: evita expression-bodied members na maioria dos casos (exceto lambdas e propriedades).
 - Boas práticas: exige modificadores de acesso explícitos, campos readonly quando possível, uso de using simplificado e sempre usar {} em blocos.
 - Espaçamento: regras bem específicas (ex.: espaço após vírgula, mas não antes; espaço ao redor de operadores; sem espaço em chamadas de método, etc.).
-- Analyzers: muitos avisos padrão (StyleCop, Sonar, CA, IDE) estão desativados, mas regras de estilo próprias continuam ativas (muitas como erro).
+- Analyzers: regras de estilo próprias.
 
 Estilo explícito, consistente e rigoroso, priorizando clareza, evitando abreviações (var, this) e incentivando recursos modernos do C#.
