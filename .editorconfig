@@ -266,7 +266,7 @@ dotnet_diagnostic.CS9107.severity = none
 # IDE0005: Remove unnecessary using directives.
 dotnet_diagnostic.IDE0005.severity = none
 # IDE0011: Add braces.
-dotnet_diagnostic.IDE0011.severity = none
+dotnet_diagnostic.IDE0011.severity = error
 # IDE0021: Use expression body for constructor.
 dotnet_diagnostic.IDE0021.severity = none
 # IDE0022: Use expression body for method.
@@ -278,3 +278,13 @@ dotnet_diagnostic.IDE0058.severity = none
 
 # Default severity for analyzer diagnostics with category 'Style'
 dotnet_analyzer_diagnostic.category-Style.severity = warning
+
+# Projetos de teste: convenções de nomenclatura e de chamada de API divergem de propósito (nomes de teste
+# Metodo_Cenario_ResultadoEsperado com underscore; chamadas HttpClient com string relativa em vez de Uri).
+[src/tests/**.cs]
+# CA1707: Identifiers should not contain underscores.
+dotnet_diagnostic.CA1707.severity = none
+# CA2234: Pass system uri objects instead of strings.
+dotnet_diagnostic.CA2234.severity = none
+# CA2213: campo Testcontainers só expõe IAsyncDisposable, descartado via IAsyncLifetime.DisposeAsync (não há Dispose síncrono a chamar).
+dotnet_diagnostic.CA2213.severity = none
